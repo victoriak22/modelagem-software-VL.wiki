@@ -1,0 +1,4 @@
+- Remover ator número análise de documento
+- Adicionar todos os atores no diagrama de casos de uso
+- Revisar fluxos secundários para implementar nos fluxos primários
+- Transformar alguns fluxos secundários em fluxos principais. Exemplo: Análise de locações pendentes ou existentes
